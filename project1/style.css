@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.form_control{
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    color: rgb(0, 0, 0);
+}
+body {
+    background-color: rgb(138, 138, 138);
+}
+button {
+    color: #0011ff;
+    background-color: aqua;
+}
+
+textarea{
+    color: rgb(226, 92, 43);
+}
+
+abhushek label{
+    color: rgb(60, 186, 62);
+}
+
+
+body{
+    background-color: #ccc;
+}
+.container{
+
+max-width: 900px;
+margin: 0 auto;
+}
+
+.apply_box {
+    max-width: 600px;
+padding: 20px;
+background-color: aliceblue;
+padding: 0 auto;
+margin-top: 50px;
+box-shadow: 4px 3px 5px rgba(1,1,1,0.1);
+border-radius: 10px;
+
+}
+
+.title_small{
+font-size: 20px;
+}
+
+.form_container{
+    display: grid;
+    margin-top: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(200px , 1fr));
+    gap: 20px;
+
+}
+
+.form_control {
+
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    font-size: 15px;
+    margin-bottom: 5px; 
+}
+
+input, select , textarea {
+
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-style: 15px;
+}
+
+input:focus{
+    outline-color: rgba(145, 207, 207, 0.515)
+}
+
+.button_container{
+display: flex;
+
+justify-content: flex-end;
+margin-top: 20px;
+
+}
+
+button{
+    background-color: rgb(90, 72, 227);
+    border: transparent solid 2px;
+    padding: 5px 10px;
+    border-radius: 7px;
+    transition: 0.3s ease-in;
+}
+
+button:hover{
+    background-color: rgba(102, 123, 245, 0.658);
+    border:black ;
+    color: #ff0000;
+    transition: 0.3s ease-out;
+    cursor: pointer;
+
+}
+s

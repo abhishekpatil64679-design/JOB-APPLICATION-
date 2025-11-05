@@ -1,0 +1,72 @@
+.container{
+    background-color:rgb(214, 216, 231) ;
+    min-height: 100vh;
+    border: 12px solid rgb(33, 36, 55);
+}
+
+.content{
+max-width: 900px;
+margin: 0 auto;
+}
+
+.top_section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    align-items: flex-end;
+    }
+    
+.top_section h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: #2e3b63;
+}
+
+
+
+.top_section h4 {
+    text-align: end;
+    font-size: 25px;
+}
+
+.image_container,img{
+width: 300px;
+height: 320px;
+border-radius: 60%;
+overflow: hidden;
+}
+.about_section{
+margin-top: 50px
+
+}
+.about_section p {
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 1.2px;
+    text-align: justify;
+}
+
+.about_section h2 {
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+
+
+biography_section {
+    font-size: 15pxpx;
+    line-height: 20px;
+    letter-spacing: 1px;
+    text-align: justify;
+
+}
+
+footer{
+    margin: 50px 0;
+
+}
+
+footer p {
+    text-align: end;
+}
